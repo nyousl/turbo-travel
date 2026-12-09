@@ -1,0 +1,67 @@
+# ===== Nao subir para o GitHub =====
+# Propositalmente fora do repositorio: quem pegar o codigo precisa montar essas partes por conta propria.
+
+# --- Binarios compilados (o codigo-fonte em C, native/refpack.c, SOBE para o GitHub) ---
+*.dll
+*.obj
+*.exp
+*.lib
+*.pdb
+
+# --- Programa pronto e arquivos de empacotamento ---
+dist/
+build/
+*.exe
+*.spec.bak
+pyi_work/
+
+# --- Dados do jogo (conteudo da EA): nunca subir ---
+*.package
+*.world
+*.objectCache
+*.objectcache
+*.ts4script
+*.sims3pack
+*.sims3
+*.precomp
+*.preload
+*.sgr
+*.rtp
+*.ttc
+Converted Files/
+**/GameData/
+**/Thumbnails/
+**/NonPackaged/
+**/DeltaPackages/
+
+# --- Backup, manifesto e sobras da conversao ---
+TurboTravel/
+**/TurboTravel/
+manifest.json
+*-converted.package
+*.turbotravel-old
+*-ORIGINAL/
+
+# --- Arquivos de teste e pastas temporarias ---
+bitio_test.dat
+scratch/
+scratchpad/
+tmp/
+temp/
+*.tmp
+*.log
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# --- Editor / sistema ---
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+.DS_Store
